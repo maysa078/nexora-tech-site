@@ -55,6 +55,14 @@ export const empresa = {
       foto: "/images/lucas.jpg",
       alt: "Foto de Lucas Almeida",
       descricao: "Responsável pela criação das interfaces e experiências digitais."
+    },
+
+    {
+      nome: "Kauanne Oliveira",
+      cargo: "Analista de Suporte em TI",
+      foto: "/images/kauanne.jpg",
+      alt: "Foto de Kauanne Oliveira",
+      descricao: "Responsável por prestar suporte técnico aos usuários"
     }
   ]
 };
