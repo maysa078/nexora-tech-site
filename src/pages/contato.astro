@@ -1,3 +1,4 @@
+
 ---
 import LayoutBase from '../layouts/LayoutBase.astro';
 import Cartao from '../components/Cartao.astro';
@@ -5,76 +6,124 @@ import { empresa } from '../data/empresa.js';
 ---
 
 <LayoutBase 
-	titulo="Fale Conosco" 
-	descricao={`Entre em contato com a ${empresa.nome}.`}
+    titulo="Fale Conosco" 
+    descricao={`Entre em contato com a ${empresa.nome}.`}
 >
-	<section class="secao">
-		<div class="container">
-          
+    <section class="secao">
+        <div class="container">
+
+            <!-- Fachada da NEXORA TECH -->
             <section class="fachada">
-              <img 
-              src="/images/fachadanexora.png" 
-              alt="Fachada da sede da Incluá"
-              />
+                <img 
+                    src="/images/fachadanexora.png"
+                    alt="Fachada da sede da NEXORA TECH"
+                    loading="eager"
+                />
             </section>
 
-			<div class="cabecalho-secao">
-				<h1>Fale Conosco</h1>
-				<p>Deseja construir uma solução de software sob medida para o seu negócio? Entre em contato com a {empresa.nome}!</p>
-			</div>
+            <div class="cabecalho-secao">
+                <h1>Fale Conosco</h1>
+                <p>
+                    Deseja construir uma solução de software sob medida 
+                    para o seu negócio? Entre em contato com 
+                    a {empresa.nome}!
+                </p>
+            </div>
 
-			<div class="grid-contato">
-				<Cartao>
-					<h2>Nossa Sede</h2>
-					<address>
-						{empresa.contato.endereco.logradouro}, {empresa.contato.endereco.complemento}<br/>
-						{empresa.contato.endereco.bairro}<br/>
-						{empresa.contato.endereco.cidadeEstado}<br/>
-						CEP: {empresa.contato.endereco.cep}
-					</address>
-				</Cartao>
+            <div class="grid-contato">
+                <Cartao>
+                    <h2>Nossa Sede</h2>
+                    <address>
+                        {empresa.contato.endereco.logradouro}, 
+                        {empresa.contato.endereco.complemento}<br/>
+                        {empresa.contato.endereco.bairro}<br/>
+                        {empresa.contato.endereco.cidadeEstado}<br/>
+                        CEP: {empresa.contato.endereco.cep}
+                    </address>
+                </Cartao>
 
-				<Cartao>
-					<h2>Canais Digitais</h2>
-					<p><strong>E-mail:</strong> <a href={`mailto:${empresa.contato.email}`}>{empresa.contato.email}</a></p>
-					<p><strong>Telefone:</strong> {empresa.contato.telefone}</p>
-				</Cartao>
-			</div>
-		</div>
-	</section>
+                <Cartao>
+                    <h2>Canais Digitais</h2>
+                    <p>
+                        <strong>E-mail:</strong>
+                        <a href={`mailto:${empresa.contato.email}`}>
+                            {empresa.contato.email}
+                        </a>
+                    </p>
+                    <p>
+                        <strong>Telefone:</strong> 
+                        {empresa.contato.telefone}
+                    </p>
+                </Cartao>
+            </div>
+
+        </div>
+    </section>
 </LayoutBase>
 
 <style>
-	.cabecalho-secao {
-		margin-bottom: 3rem;
-	}
+    .fachada {
+        width: 100%;
+        max-width: 1000px;
+        margin: 0 auto 2rem;
+        overflow: hidden;
+        border-radius: 12px;
+    }
 
-	.cabecalho-secao p {
-		font-size: 1.125rem;
-		color: var(--cor-texto-secundario);
-	}
+    .fachada img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
 
-	.grid-contato {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-		gap: 2rem;
-	}
+    .cabecalho-secao {
+        margin-bottom: 3rem;
+    }
 
-	.grid-contato h2 {
-		font-size: 1.5rem;
-		margin-bottom: 1rem;
-		color: var(--cor-secundaria);
-	}
+    .cabecalho-secao p {
+        font-size: 1.125rem;
+        color: var(--cor-texto-secundario);
+    }
 
-	address {
-		font-style: normal;
-	}
+    .grid-contato {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+    }
 
-	.grid-contato p {
-		margin-bottom: 0.5rem;
-	}
+    .grid-contato h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+        color: var(--cor-secundaria);
+    }
 
-	.grid-contato p:last-child {
-		margin-bottom: 0;
-	}
+    address {
+        font-style: normal;
+    }
+
+    .grid-contato p {
+        margin-bottom: 0.5rem;
+    }
+
+    .grid-contato p:last-child {
+        margin-bottom: 0;
+    }
+
+    @media (max-width: 600px) {
+        .fachada {
+            margin-bottom: 1.5rem;
+            border-radius: 8px;
+        }
+
+        .fachada img {
+            border-radius: 8px;
+        }
+
+        .grid-contato {
+            grid-template-columns: 1fr;
+        }
+    }
 </style>
