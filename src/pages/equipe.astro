@@ -18,7 +18,7 @@ import { empresa } from '../data/empresa.js';
 			<div class="grid-equipe">
 				{empresa.equipe.map((membro) => (
 					<Cartao>
-						<div class="card-membro-conteudo">
+						<div class="card-membro-conteudo", "cartao">
 							<img 
 								src={membro.foto} 
 								alt={membro.alt} 
@@ -59,6 +59,7 @@ import { empresa } from '../data/empresa.js';
 	}
 
 	.card-membro-conteudo {
+		background-color: #c487ef
 		text-align: center;
 		display: flex;
 		flex-direction: column;
