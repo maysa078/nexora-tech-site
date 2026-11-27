@@ -1,25 +1,27 @@
 /* src/styles/global.css */
 :root {
   /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #0d1520; /* Quase preto */
-  --cor-secundaria: #0058ec; /* Azul escuro do degradê (links e botões) */
-  --cor-destaque: #008ff7; /* Azul claro do degradê (decorativo) */
-  --cor-fundo: #ffffff;
-  --cor-fundo-alt: #f8fafc;
-  --cor-texto: #334155;
-  --cor-texto-secundario: #64748b;
-  --cor-texto-invertido: #ffffff;
-  --cor-texto-invertido-suave: #cbd5e1;
-  --cor-borda: #e2e8f0;
+  --cor-primaria: #120A2E;       /* fundo escuro e títulos */
+  --cor-secundaria: #6C2BD9;     /* roxo principal */
+  --cor-destaque: #2F6BFF;       /* azul de apoio */
+  --cor-ciano: #22D3EE;          /* NOVA: ciano de destaque */
+  --cor-fundo: #FFFFFF;
+  --cor-fundo-alt: #F6F4FF;      /* fundo claro lilás */
+  --cor-texto: #1B1236;
+  --cor-texto-secundario: #5B5876;
+  --cor-texto-invertido: #FFFFFF;
+  --cor-texto-invertido-suave: #D5CDF2;
+  --cor-borda: #E3DFF5;
   
-  /* Variável para o Hero */
-  --cor-hero-fim: #00224d;
+   /* Fim do degradê do Hero (um roxo escuro, para o brilho da paleta) */
+  --cor-hero-fim: #2A1470;
 
   /* Degradês Globais */
   --degrade-marca: linear-gradient(
     90deg,
     var(--cor-secundaria),
-    var(--cor-destaque)
+    var(--cor-destaque),
+    var(--cor-ciano)
   );
   --degrade-hero: linear-gradient(
     135deg,
@@ -27,7 +29,7 @@
     var(--cor-hero-fim)
   );
 
-  /* Variáveis Estruturais */
+  /* Variáveis Estruturais (sem mudança) */
   --borda-raio: 8px;
   --sombra-cartao: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   --sombra-cartao-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.1);

@@ -50,10 +50,10 @@ export const empresa = {
       descricao: "Responsável pela programação, criação e manutenção de sistemas."
     },
     {
-      nome: "Lucas Almeida",
+      nome: "Gessica Gomes",
       cargo: "Designer de UI/UX",
-      foto: "/images/lucas.jpg",
-      alt: "Foto de Lucas Almeida",
+      foto: "/images/gessica.jpg",
+      alt: "Foto de Gessica Gomes",
       descricao: "Responsável pela criação das interfaces e experiências digitais."
     },
 
