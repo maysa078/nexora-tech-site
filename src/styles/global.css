@@ -1,7 +1,10 @@
 /* src/styles/global.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap');
+
 :root {
   /* Paleta de Cores baseada no Logo */
-  --cor-primaria: #120A2E;       /* fundo escuro e títulos */
+ --cor-primaria: #120A2E;       /* fundo escuro e títulos */
   --cor-secundaria: #6C2BD9;     /* roxo principal */
   --cor-destaque: #2F6BFF;       /* azul de apoio */
   --cor-ciano: #22D3EE;          /* NOVA: ciano de destaque */
@@ -12,8 +15,12 @@
   --cor-texto-invertido: #FFFFFF;
   --cor-texto-invertido-suave: #D5CDF2;
   --cor-borda: #E3DFF5;
-  
-   /* Fim do degradê do Hero (um roxo escuro, para o brilho da paleta) */
+  --fonte-titulo: 'Sora', system-ui, sans-serif;
+  --fonte-corpo: 'Inter', system-ui, sans-serif;
+  --cor-fundo-pagina: #F6F4FF;
+  --cor-fundo-alt: #EEEAFB;
+
+  /* Fim do degradê do Hero (um roxo escuro, para o brilho da paleta) */
   --cor-hero-fim: #2A1470;
 
   /* Degradês Globais */
@@ -43,9 +50,8 @@
 }
 
 body {
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    Oxygen, Ubuntu, Cantarell, sans-serif;
-  background-color: var(--cor-fundo);
+  font-family: var(--fonte-corpo);
+  background-color: var(--cor-fundo-pagina);
   color: var(--cor-texto);
   line-height: 1.6;
   display: flex;
@@ -58,6 +64,7 @@ main {
 }
 
 h1, h2, h3 {
+  font-family: var(--fonte-titulo); /* linha nova, junto das regras que já existem */
   color: var(--cor-primaria);
   line-height: 1.2;
   margin-bottom: 1rem;
@@ -106,4 +113,24 @@ a:hover {
 .btn:hover {
   background-color: var(--cor-primaria);
   text-decoration: none;
+}
+
+/* Botão com degradê roxo → azul */
+.btn {
+  background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-destaque));
+}
+.btn:hover {
+  background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-destaque));
+  filter: brightness(1.12);
+}
+
+/* Links sobre fundo escuro (rodapé, hero) em ciano */
+.rodape a,
+.hero a:not(.btn) {
+  color: var(--cor-ciano);
+}
+
+.btn,
+.navegacao a {
+  font-family: var(--fonte-titulo);
 }

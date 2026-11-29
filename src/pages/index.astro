@@ -2,6 +2,11 @@
 import LayoutBase from '../layouts/LayoutBase.astro';
 import Cartao from '../components/Cartao.astro';
 import { empresa } from '../data/empresa.js';
+
+// Separa as 3 últimas palavras do slogan para aplicar o degradê
+const palavras = empresa.slogan.split(' ');
+const sloganInicio = palavras.slice(0, -3).join(' ');
+const sloganDestaque = palavras.slice(-3).join(' ');
 ---
 
 <LayoutBase 
@@ -10,7 +15,7 @@ import { empresa } from '../data/empresa.js';
 >
 	<section class="hero">
 		<div class="container">
-			<h1>{empresa.slogan}</h1>
+			<h1>{sloganInicio} <span class="destaque-titulo">{sloganDestaque}</span></h1>
 			<p class="hero-descricao">{empresa.missao}</p>
 			<a href="/contato" class="btn">Fale Conosco</a>
 		</div>
@@ -28,10 +33,19 @@ import { empresa } from '../data/empresa.js';
 
 <style>
 	.hero {
-		background: var(--degrade-hero);
-		color: var(--cor-texto-invertido);
-		padding: 6rem 0;
-	}
+	background:
+		radial-gradient(circle at 80% 20%, rgba(108, 43, 217, 0.55), transparent 55%),
+		var(--degrade-hero);
+	color: var(--cor-texto-invertido);
+	padding: 6rem 0;
+}
+
+.destaque-titulo {
+	background: linear-gradient(90deg, #a78bfa, var(--cor-ciano));
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
 
 	.hero h1 {
 		color: var(--cor-texto-invertido);

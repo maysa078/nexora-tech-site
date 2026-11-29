@@ -1,6 +1,6 @@
 export const empresa = {
   nome: "Nexora Tech",
-  slogan: "Tecnologia que trasnfomar ideais em soluções.",
+  slogan: "Tecnologia que trasnforma ideias em soluções.",
   historia:
     "A Nexora Tech surgiu da ideia de transformar tecnologia em soluções simples, eficientes e acessíveis para empresas e pessoas. Criada por jovens apaixonados por inovação e desenvolvimento de software, a empresa começou com o objetivo de desenvolver sistemas personalizados que facilitassem tarefas, organizassem processos e ajudassem seus clientes a crescer.",
   missao:
@@ -24,7 +24,7 @@ export const empresa = {
   publicoAlvo:
     "Pequenas e médias empresas, empreendedores e profissionais que precisam de sistemas, sites e soluções digitais personalizadas para melhorar seus processos e serviços.",
   contato: {
-    email: "ccontato@nexoratech.com.br",
+    email: "contato@nexoratech.com.br",
     telefone: "(86) 98888-4521",
     endereco: {
       logradouro: "Avenida da Tecnologia, nº 250 ",
