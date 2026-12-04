@@ -24,11 +24,11 @@ export const empresa = {
   publicoAlvo:
     "Pequenas e médias empresas, empreendedores e profissionais que precisam de sistemas, sites e soluções digitais personalizadas para melhorar seus processos e serviços.",
   contato: {
-    email: "contato@nexoratech.com.br",
-    telefone: "(86) 98888-4521",
+    email:  " contato@nexoratech.com.br",
+    telefone: " (86) 98888-4521",
     endereco: {
-      logradouro: "Avenida da Tecnologia, nº 250 ",
-      complemento: "Andar 19",
+      logradouro: "Avenida da Tecnologia, nº 250",
+      complemento: " Andar 19",
       bairro: "Petecas",
       cidadeEstado: "Piripiri, PI",
       cep: "64260-000"
@@ -62,7 +62,7 @@ export const empresa = {
       cargo: "Analista de Suporte em TI",
       foto: "/images/kauanne.jpg",
       alt: "Foto de Kauanne Oliveira",
-      descricao: "Responsável por prestar suporte técnico aos usuários"
+      descricao: "Responsável por prestar suporte técnico aos usuários."
     }
   ]
 };
