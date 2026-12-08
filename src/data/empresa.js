@@ -1,6 +1,6 @@
 export const empresa = {
   nome: "Nexora Tech",
-  slogan: "Tecnologia que trasnforma ideias em soluções.",
+  slogan: "Tecnologia que transforma ideias em soluções.",
   historia:
     "A Nexora Tech surgiu da ideia de transformar tecnologia em soluções simples, eficientes e acessíveis para empresas e pessoas. Criada por jovens apaixonados por inovação e desenvolvimento de software, a empresa começou com o objetivo de desenvolver sistemas personalizados que facilitassem tarefas, organizassem processos e ajudassem seus clientes a crescer.",
   missao:
